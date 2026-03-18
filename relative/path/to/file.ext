@@ -1,0 +1,11 @@
+# Check if Facebook login is enabled in the configuration
+if config.facebook_login_enabled:
+    # Attempt to log in with Facebook
+    try:
+        # Assuming the login function is named `login_with_facebook`
+        login_with_facebook(user_credentials)
+    except Exception as e:
+        # Log the error and inform the user
+        print(f'Error logging in with Facebook: {e}')
+else:
+    print('Facebook login is not enabled in the configuration.')
